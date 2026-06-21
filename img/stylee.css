@@ -1,0 +1,144 @@
+:root {
+
+    --bs-primary: #6f42c1; 
+}
+
+
+.main-bg {
+    background-color: var(--bs-primary) !important;
+}
+
+
+.text-primary {
+    color: var(--bs-primary) !important;
+}
+
+.btn-primary {
+    background-color: var(--bs-primary) !important;
+    border-color: var(--bs-primary) !important;
+}
+
+
+.border-primary {
+    border-color: var(--bs-primary) !important;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+
+/*start nav*/
+
+
+.navbar-nav .nav-link:hover {
+    color: #6f42c1 !important; 
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+.navbar-nav .nav-link {
+    position: relative;
+}
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #6f42c1;
+    transition: width 0.3s;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 100%;
+}
+
+.dropdown-mega:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; 
+    opacity: 1;
+    transition: 0.3s;
+}
+
+
+.dropdown-menu {
+    display: none;
+    transition: all 0.3s ease-in-out;
+}
+
+/*start hero */
+.hero{
+    background-image: url('./hero-bg-img.png');
+    background-size:cover;
+
+
+ .layer{
+    inset: 0;
+    background-color:#481472a2 ;
+
+}
+}
+
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175)!important;
+}
+
+.bi-heart-fill:hover {
+    color: red !important;
+    cursor: pointer;
+}
+
+
+
+.nav-pills .nav-link{
+    color:#222;
+    background:transparent;
+    border-radius:0;
+}
+
+.nav-pills .nav-link.active{
+    color:#635BFF;
+    background:transparent;
+    border-bottom:3px solid #635BFF;
+}
+
+.icon-box{
+    width:55px;
+    height:55px;
+    background:#f4f1ff;
+    border-radius:12px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#635BFF;
+}
+
+.success-card{
+    position:absolute;
+    left:-20px;
+    bottom:20px;
+
+    background:white;
+    padding:20px 35px;
+
+    border-radius:16px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.success-card h2{
+    color:#635BFF;
+    margin:0;
+}
